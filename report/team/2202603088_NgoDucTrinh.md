@@ -1,6 +1,6 @@
 # Báo cáo cá nhân · Day 25 · P3 · Ngọ Đức Trinh
 
-MSSV: 2A202603088
+MSSV: 2202603088 (cũng là 2A202603088)
 
 **Mã nhóm:** XBach · **Vai:** P3 · **Phần việc:** `audit_log.csv`, `fix_log.csv`, ngân sách mở box, `model_defect_report.md`, các phiếu `TK-01..04`.
 

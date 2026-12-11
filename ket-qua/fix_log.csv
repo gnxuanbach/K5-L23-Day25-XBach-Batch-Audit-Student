@@ -1,4 +1,9 @@
 lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
-lo6,all,all,dz,-0.52,"L-Z: trung vi lech day Car +0.52 Cyclist +0.55 m (n=117,56)",192,E2 135/178 (76%); gap Car +0.52 Cyclist +0.55 Ped +0.87,E2 78/178 (44%); gap Car 0.00 Cyclist +0.03 Ped +0.35 (n=5),"Y: ve lai Side view LiDAR 5 xe that (audit_log lo6): truoc sua day hop nang ~+0.35..+0.6 m, sau sua gap -0.17..+0.11 m, hop khop mui xe va mat duong"
+lo6,box (sửa tay trong CVAT),Car+Cyclist+Pedestrian,dz,"-0,59 … -0,22 (trung vị -0,45)","L-Z: box nổi trên mặt đường; lo6 Car đáy−đất cao hơn các lô khác (+0,05 … +0,14)",30,"Car đáy−đất +0,52 m (n=117); Cyclist +0,55 m (n=56)","Car +0,35 m (n=53); Cyclist +0,20 m (n=14)",chờ vòng 3 (P2)
+lo6,box (sửa tay trong CVAT),Car+Cyclist+Pedestrian,drop,122 box,"E6: box không có vật thuộc class cần gán (box ma, cây, cột…), đã xem từng box",122,192 box,70 box,chờ vòng 3 (P2)
+lo6,box (sửa tay trong CVAT),Car+Cyclist,dyaw,≈180°,E1: box ngược hướng,8,ngược hướng,đúng hướng,chờ vòng 3 (P2)
+lo6,box (sửa tay trong CVAT),Car,dx/dy,dời tâm sang đúng vật,E7: tâm box lệch khỏi vật,3,"tâm lệch > 0,3 m",tâm trên vật,chờ vòng 3 (P2)
+lo6,box (sửa tay trong CVAT),Car,label,Car → Cyclist,E4: sai class,1,Car,Cyclist,chờ vòng 3 (P2)
+lo6,box (sửa tay trong CVAT),Bus+Car+Cyclist+Pedestrian,add,12 box,E5: vật có thật chưa có box,12,70 box,82 box,chờ vòng 3 (P2)
 lo4,all,Car,scale-l/w/h --keep-base,1.15,"L-SIZE: Car 3.54x1.49x1.27 = 0.80-0.83 lan tham chieu, 0% trong Bang 4.3",135,Car trong Bang 4.3 87/135 (+-15%); 3.54x1.49x1.27,Car trong Bang 4.3 134/135; 4.07x1.71x1.47; lech day khong doi (+0.09),"Y: ve lai top view 6 box lo4: sau scale x1.15 hop khop cum diem cua cac xe that (s03f52 p15, s05f09 p5, p9)"
 lo1,all,all,dx/dy,-0.28 / +0.26,"L-XY: cum diem lech co he thong (-0.28,+0.26) m so voi tam hop",220,"off trung vi 0.57 m (dx -0.28, dy +0.26)","off trung vi 0.42 m (dx -0.09, dy +0.06)","Y: ve lai top view 6 box lo1: sau dx/dy cum diem nam gon trong hop (s01f29 p33, s01f59 p15, s04f15 p17); 2 box chua ket luan"
