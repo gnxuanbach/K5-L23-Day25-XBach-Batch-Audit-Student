@@ -1,0 +1,205 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo6,s01f43,p1,Pedestrian,2,P1,Y,E3,chinh,box,Y,pp_id 578; box_id cuối p1; kích thước lệch 30%; chỉnh yaw 12°
+lo6,s01f43,p2,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 321; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p3,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 919; box_id cuối p2; hạ đáy -0,40 m"
+lo6,s01f43,p4,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 62; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p5,Cyclist,2,P1,Y,E1,nang,box,Y,"pp_id 487; box_id cuối p3; xoay 173°; hạ đáy -0,22 m"
+lo6,s01f43,p6,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 683; box_id cuối p4; hạ đáy -0,30 m"
+lo6,s01f43,p7,Cyclist,2,P1,Y,E1,nang,box,Y,"pp_id 620; box_id cuối p5; xoay 165°; hạ đáy -0,46 m"
+lo6,s01f43,p8,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 51; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p9,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 215; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p10,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 185; box_id cuối p6; hạ đáy -0,42 m"
+lo6,s01f43,p11,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 81; box_id cuối p7; hạ đáy -0,41 m"
+lo6,s01f43,p12,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 857; box_id cuối p8; hạ đáy -0,46 m"
+lo6,s01f43,p13,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 610; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p14,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 785; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p15,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 780; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p16,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 716; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p17,Car,2,P1,Y,OK,,box,N,pp_id 405; box_id cuối p9
+lo6,s01f43,p18,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 621; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p19,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 996; box_id cuối p10; hạ đáy -0,45 m"
+lo6,s01f43,p20,Cyclist,2,P1,Y,E1,nang,box,Y,"pp_id 463; box_id cuối p11; xoay 179°; hạ đáy -0,52 m"
+lo6,s01f43,p21,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 180; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p22,Cyclist,2,P1,Y,E1,nang,box,Y,"pp_id 12; box_id cuối p12; xoay 174°; hạ đáy -0,59 m"
+lo6,s01f43,p23,Cyclist,2,P1,Y,OK,,box,N,pp_id 99; box_id cuối p13
+lo6,s01f43,p24,Car,2,P1,Y,E1,nang,box,Y,"pp_id 888; box_id cuối p14; xoay 175°; hạ đáy -0,58 m; kích thước lệch 22%; dời tâm 0.34 m"
+lo6,s01f43,p25,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 400; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p26,Car,2,P1,Y,E1,nang,box,Y,"pp_id 424; box_id cuối p15; xoay 177°; hạ đáy -0,28 m; chỉnh kích thước tới 0.52 m"
+lo6,s01f43,p27,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 588; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p28,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 891; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p29,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 158; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p30,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 296; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p31,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 962; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p32,Cyclist,2,P1,Y,E1,nang,box,Y,pp_id 695; box_id cuối p16; xoay 178°
+lo6,s01f43,p33,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 439; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p34,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 563; box_id cuối p17; hạ đáy -0,40 m"
+lo6,s01f43,p35,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 34; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f43,p36,Cyclist,2,P1,Y,OK,,box,N,pp_id 738; box_id cuối p18
+lo6,s01f56,p1,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 156; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p2,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 612; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p3,Car,2,P1,Y,OK,,box,Y,pp_id 336; box_id cuối p1; chỉnh nhỏ dưới ngưỡng phải sửa
+lo6,s01f56,p4,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 702; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p5,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 580; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p6,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 918; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p7,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 852; box_id cuối p2; hạ đáy -0,44 m; kích thước lệch 17%; dời tâm 0.47 m"
+lo6,s01f56,p8,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 739; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p9,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 932; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p10,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 730; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p11,Car,2,P1,Y,OK,,box,N,pp_id 573; box_id cuối p3
+lo6,s01f56,p12,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 461; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p13,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 115; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p14,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 363; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p15,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 341; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p16,Car,2,P1,Y,E7,nang,box,Y,pp_id 572; box_id cuối p4; dời tâm 1.4 m sang đúng vật; xoay 177°
+lo6,s01f56,p17,Car,2,P1,Y,OK,,box,N,pp_id 25; box_id cuối p5
+lo6,s01f56,p18,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 350; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p19,Car,2,P1,Y,OK,,box,N,pp_id 87; box_id cuối p6
+lo6,s01f56,p20,Pedestrian,2,P1,Y,,,box,Y,pp_id 290; box_id cuối p7; chỉnh yaw 41°
+lo6,s01f56,p21,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 462; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p22,Car,2,P1,Y,OK,,box,N,pp_id 265; box_id cuối p8
+lo6,s01f56,p23,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 688; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p24,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 162; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p25,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 139; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p26,Car,2,P1,Y,OK,,box,N,pp_id 837; box_id cuối p9
+lo6,s01f56,p27,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 164; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p28,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 712; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p29,Cyclist,2,P1,Y,E1,nang,box,Y,pp_id 465; box_id cuối p10; xoay 154°
+lo6,s01f56,p30,Car,2,P1,Y,OK,,box,N,pp_id 530; box_id cuối p11
+lo6,s01f56,p31,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 4; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p32,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 824; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p33,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 433; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p34,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 107; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p35,Car,2,P1,Y,E7,nang,box,Y,pp_id 163; box_id cuối p12; dời tâm 1.1 m sang đúng vật; xoay 178°
+lo6,s01f56,p36,Pedestrian,2,P1,Y,E6,chinh,box,Y,"pp_id 666; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p37,Car,2,P1,Y,OK,,box,N,pp_id 986; box_id cuối p13
+lo6,s01f56,p38,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 388; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s01f56,p39,Car,2,P1,Y,OK,,box,N,pp_id 853; box_id cuối p14
+lo6,s01f56,p40,Car,2,P1,Y,OK,,box,N,pp_id 987; box_id cuối p15
+lo6,s02f34,p1,Car,2,P1,Y,OK,,box,N,pp_id 303; box_id cuối p1
+lo6,s02f34,p2,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 85; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p3,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 669; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p4,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 240; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p5,Pedestrian,2,P1,Y,E6,chinh,box,Y,"pp_id 268; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p6,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 11; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p7,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 253; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p8,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 234; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p9,Car,2,P1,Y,OK,,box,N,pp_id 9; box_id cuối p2
+lo6,s02f34,p10,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 468; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p11,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 929; box_id cuối p3; hạ đáy -0,45 m; dời tâm 0.30 m; chỉnh kích thước tới 0.25 m"
+lo6,s02f34,p12,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 617; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p13,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 941; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p14,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 49; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p15,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 407; box_id cuối p4; hạ đáy -0,57 m; kích thước lệch 26%; dời tâm 0.35 m"
+lo6,s02f34,p16,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 593; box_id cuối p5; hạ đáy -0,26 m"
+lo6,s02f34,p17,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 790; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p18,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 354; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p19,Car,2,P1,Y,OK,,box,N,pp_id 317; box_id cuối p6
+lo6,s02f34,p20,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 591; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p21,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 774; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p22,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 274; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p23,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 177; box_id cuối p7; hạ đáy -0,49 m; kích thước lệch 39%; dời tâm 0.99 m"
+lo6,s02f34,p24,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 348; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p25,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 167; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p26,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 868; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p27,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 104; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s02f34,p28,Cyclist,2,P1,Y,,,box,Y,pp_id 383; box_id cuối p8; chỉnh yaw 22°
+lo6,s02f34,p29,Car,2,P1,Y,OK,,box,N,pp_id 602; box_id cuối p9
+lo6,s02f34,p30,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 466; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p1,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 39; box_id cuối p1; hạ đáy -0,25 m"
+lo6,s03f57,p2,Car,2,P1,Y,OK,,box,N,pp_id 931; box_id cuối p2
+lo6,s03f57,p3,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 221; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p4,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 846; box_id cuối p3; hạ đáy -0,39 m; chỉnh kích thước tới 0.49 m"
+lo6,s03f57,p5,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 615; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p6,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 768; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p7,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 784; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p8,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 937; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p9,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 353; box_id cuối p4; hạ đáy -0,47 m"
+lo6,s03f57,p10,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 507; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p11,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 94; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p12,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 47; box_id cuối p5; hạ đáy -0,46 m; chỉnh kích thước tới 0.36 m"
+lo6,s03f57,p13,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 241; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p14,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 304; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p15,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 971; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p16,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 261; box_id cuối p6; hạ đáy -0,53 m; chỉnh kích thước tới 0.30 m"
+lo6,s03f57,p17,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 442; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p18,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 532; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p19,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 880; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p20,Car,2,P1,Y,OK,,box,N,pp_id 387; box_id cuối p7
+lo6,s03f57,p21,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 499; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p22,Cyclist,2,P1,Y,E2,chinh,lot,Y,"pp_id 646; box_id cuối p8; hạ đáy -0,50 m; chỉnh yaw 14°"
+lo6,s03f57,p23,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 152; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p24,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 207; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p25,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 91; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p26,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 98; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p27,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 111; box_id cuối p9; hạ đáy -0,42 m"
+lo6,s03f57,p28,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 758; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p29,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 505; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p30,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 170; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p31,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 980; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p32,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 396; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p33,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 430; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p34,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 423; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p35,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 958; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p36,Car,2,P1,Y,OK,,box,N,pp_id 194; box_id cuối p10
+lo6,s03f57,p37,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 599; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p38,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 554; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s03f57,p39,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 489; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p1,Car,2,P1,Y,E4,nang,box,Y,"pp_id 875; box_id cuối p9; đổi Car → Cyclist; dời tâm 1.6 m sang đúng vật; hạ đáy -0,59 m; kích thước lệch 51%; chỉnh yaw 61°"
+lo6,s04f47,p2,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 981; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p3,Car,2,P1,Y,OK,,box,N,pp_id 153; box_id cuối p1
+lo6,s04f47,p4,Car,2,P1,Y,OK,,box,N,pp_id 294; box_id cuối p2
+lo6,s04f47,p5,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 527; box_id cuối p3; hạ đáy -0,50 m; chỉnh kích thước tới 0.22 m"
+lo6,s04f47,p6,Car,2,P1,Y,OK,,box,N,pp_id 48; box_id cuối p4
+lo6,s04f47,p7,Car,2,P1,Y,E7,nang,box,Y,pp_id 37; box_id cuối p5; dời tâm 2.8 m sang đúng vật; kích thước lệch 21%
+lo6,s04f47,p8,Car,2,P1,Y,OK,,box,N,pp_id 558; box_id cuối p6
+lo6,s04f47,p9,Car,2,P1,Y,OK,,box,N,pp_id 364; box_id cuối p7
+lo6,s04f47,p10,Pedestrian,2,P1,Y,E6,chinh,box,Y,"pp_id 672; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p11,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 200; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p12,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 3; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p13,Car,2,P1,Y,OK,,box,N,pp_id 924; box_id cuối p8
+lo6,s04f47,p14,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 818; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p15,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 110; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p16,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 641; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p17,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 828; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p18,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 553; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p19,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 661; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s04f47,p20,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 26; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p1,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 876; box_id cuối p9; hạ đáy -0,33 m"
+lo6,s05f41,p2,Car,2,P1,Y,OK,,box,N,pp_id 361; box_id cuối p1
+lo6,s05f41,p3,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 476; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p4,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 864; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p5,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 311; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p6,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 909; box_id cuối p2; hạ đáy -0,55 m; kích thước lệch 38%"
+lo6,s05f41,p7,Car,2,P1,Y,E2,chinh,lot,Y,"pp_id 500; box_id cuối p3; hạ đáy -0,41 m"
+lo6,s05f41,p8,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 397; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p9,Car,2,P1,Y,OK,,box,N,pp_id 273; box_id cuối p4
+lo6,s05f41,p10,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 10; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p11,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 698; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p12,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 595; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p13,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 811; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p14,Car,2,P1,Y,OK,,box,N,pp_id 186; box_id cuối p5
+lo6,s05f41,p15,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 195; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p16,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 277; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p17,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 523; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p18,Car,2,P1,Y,OK,,box,N,pp_id 584; box_id cuối p6
+lo6,s05f41,p19,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 282; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p20,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 873; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p21,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 295; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p22,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 776; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p23,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 479; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p24,Car,2,P1,Y,E6,chinh,box,Y,"pp_id 550; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p25,Car,2,P1,Y,OK,,box,N,pp_id 27; box_id cuối p7
+lo6,s05f41,p26,Cyclist,2,P1,Y,E6,chinh,box,Y,"pp_id 288; xóa: không có vật thuộc class cần gán (box ma, cây, cột…)"
+lo6,s05f41,p27,Cyclist,2,P1,Y,OK,,box,N,pp_id 583; box_id cuối p8
+lo6,s01f43,p19,Car,2,P1,N,E5,nang,box,Y,"box thêm (chép từ pp_id 919), cách xe 23.2 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s01f43,p20,Pedestrian,2,P1,N,E5,nang,box,Y,"box thêm (chép từ pp_id 578), cách xe 14.3 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s01f56,p16,Car,2,P1,N,E5,nang,box,Y,"box thêm (chép từ pp_id 852), cách xe 4.8 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s01f56,p17,Cyclist,2,P1,N,E5,nang,box,Y,"box thêm (chép từ pp_id 465), cách xe 39.9 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s01f56,p18,Pedestrian,2,P1,N,E5,nang,box,Y,"box thêm (chép từ pp_id 290), cách xe 13.5 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s01f56,p19,Pedestrian,2,P1,N,E5,nang,box,Y,"box thêm (chép từ pp_id 290), cách xe 14.3 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s01f56,p20,Cyclist,2,P1,N,E5,nang,box,Y,"box thêm (chép từ pp_id 465), cách xe 13.8 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s03f57,p11,Bus,2,P1,N,E5,nang,box,Y,"box thêm mới CVAT-25423, cách xe 24.5 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s03f57,p12,Bus,2,P1,N,E5,nang,box,Y,"box thêm mới CVAT-25424, cách xe 36.3 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s04f47,p10,Cyclist,2,P1,N,E5,nang,box,Y,"box thêm mới CVAT-25426, cách xe 39.9 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s04f47,p11,Car,2,P1,N,E5,nang,box,Y,"box thêm (chép từ pp_id 37), cách xe 48.2 m; box_id là vị trí trong lo6_fixed.json"
+lo6,s05f41,p10,Bus,2,P1,N,E5,nang,box,Y,"box thêm mới CVAT-25429, cách xe 6.2 m; box_id là vị trí trong lo6_fixed.json"
