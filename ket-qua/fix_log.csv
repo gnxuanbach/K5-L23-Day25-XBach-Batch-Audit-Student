@@ -5,3 +5,5 @@ lo6,box (sửa tay trong CVAT),Car+Cyclist,dyaw,≈180°,E1: box ngược hướ
 lo6,box (sửa tay trong CVAT),Car,dx/dy,dời tâm sang đúng vật,E7: tâm box lệch khỏi vật,3,"tâm lệch > 0,3 m",tâm trên vật,chờ vòng 3 (P2)
 lo6,box (sửa tay trong CVAT),Car,label,Car → Cyclist,E4: sai class,1,Car,Cyclist,chờ vòng 3 (P2)
 lo6,box (sửa tay trong CVAT),Bus+Car+Cyclist+Pedestrian,add,12 box,E5: vật có thật chưa có box,12,70 box,82 box,chờ vòng 3 (P2)
+lo4,all,Car,scale-l/w/h --keep-base,1.15,"L-SIZE: Car 3.54x1.49x1.27 = 0.80-0.83 lan tham chieu, 0% trong Bang 4.3",135,Car trong Bang 4.3 87/135 (+-15%); 3.54x1.49x1.27,Car trong Bang 4.3 134/135; 4.07x1.71x1.47; lech day khong doi (+0.09),"Y: ve lai top view 6 box lo4: sau scale x1.15 hop khop cum diem cua cac xe that (s03f52 p15, s05f09 p5, p9)"
+lo1,all,all,dx/dy,-0.28 / +0.26,"L-XY: cum diem lech co he thong (-0.28,+0.26) m so voi tam hop",220,"off trung vi 0.57 m (dx -0.28, dy +0.26)","off trung vi 0.42 m (dx -0.09, dy +0.06)","Y: ve lai top view 6 box lo1: sau dx/dy cum diem nam gon trong hop (s01f29 p33, s01f59 p15, s04f15 p17); 2 box chua ket luan"
