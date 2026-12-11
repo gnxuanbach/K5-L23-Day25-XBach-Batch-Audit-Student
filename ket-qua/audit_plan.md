@@ -1,8 +1,8 @@
-# Kế hoạch kiểm định · Nhóm <mã>
+# Kế hoạch kiểm định · Nhóm xbach
 
 ## 1. Giả thuyết (≥ 3, mỗi giả thuyết có cách bác bỏ)
 
-- **H1 (`L-Z` — Sai độ cao đáy box):** Một hoặc nhiều lô trong `lo1`–`lo6` bị lệch độ cao hệ thống (toàn bộ box của một class bay cao hơn hoặc chìm dưới mặt đường). **Bác bỏ nếu:** trung vị đáy box (`z - h/2`) của mọi class có `n >= 5` lệch ≤ `0,20 m` so với độ cao tham chiếu trong README (`Car: -1,74 m`, `Truck: -1,65 m`, `Bus: -1,73 m`, `Cyclist: -1,56 m`, `Pedestrian: -1,46 m`) và trung vị `|base - ground_z| <= 0,20 m`.
+- **H1 (`L-Z` — Sai độ cao đáy box):** Một hoặc nhiều lô trong `lo1`–`lo6` bị lệch độ cao hệ thống . **Bác bỏ nếu:** trung vị đáy box (`z - h/2`) của mọi class có `n >= 5` lệch ≤ `0,20 m` so với độ cao tham chiếu trong README (`Car: -1,74 m`, `Truck: -1,65 m`, `Bus: -1,73 m`, `Cyclist: -1,56 m`, `Pedestrian: -1,46 m`) và trung vị `|base - ground_z| <= 0,20 m`.
 - **H2 (`L-SIZE` — Sai kích thước cả lô):** Một hoặc nhiều lô bị co giãn kích thước hệ thống ở một hoặc nhiều class. **Bác bỏ nếu:** tỉ lệ box nằm trong Bảng 4.3 đạt ≥ `85%` ở mỗi class có `n >= 5`, và trung vị `(l, w, h)` của `Car` không lệch quá `10%` so với kích thước điển hình (`4,42 × 1,80 × 1,55 m`).
 - **H3 (`L-XY` — Lệch vị trí trên mặt bằng):** Một hoặc nhiều lô bị dịch tâm box theo trục ngang `(x, y)` so với cụm điểm LiDAR của vật thể. **Bác bỏ nếu:** trên các box có ≥ 5 điểm LiDAR bên trong (`ctx.points_in`), trung vị độ lệch ngang `hypot(dx, dy) <= 0,25 m` và độ dịch có hướng `|median(dx)| <= 0,20 m`, `|median(dy)| <= 0,20 m`.
 - **H4 (`L-YAW` — Ngược hướng cả lô):** Một hoặc nhiều lô bị xoay ngược hướng (`yaw` lệch ~180°) trên một class (ví dụ `Cyclist` ngược chiều so với dòng xe `Car` lân cận). **Bác bỏ nếu:** tỉ lệ `Cyclist` có `|Δyaw| > 135°` so với `Car` gần nhất trong `8 m` nhỏ hơn `25%`, hoặc khi mở xem camera thấy đầu/đuôi khớp với hướng box.
